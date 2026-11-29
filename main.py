@@ -11,6 +11,7 @@
 #from dotenv import load_dotenv
 #load_dotenv()
 #from langchain_openai import ChatOpenAI
+#수정
 from langchain.chat_models import init_chat_model
 import streamlit as st
 
